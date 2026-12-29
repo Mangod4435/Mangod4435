@@ -10,6 +10,8 @@
 
 <a href="https://github.com/Mangod4435/Cat-Clicker-Unity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cat-clicker-unity-dark.svg"><img src="assets/project-cat-clicker-unity-light.svg" width="49%" alt="Cat-Clicker-Unity"></picture></a>&nbsp;<a href="https://github.com/Mangod4435/project-dasher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-project-dasher-dark.svg"><img src="assets/project-project-dasher-light.svg" width="49%" alt="project-dasher"></picture></a>
 
+<a href="https://github.com/Mangod4435/CLIVN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-clivn-dark.svg"><img src="assets/project-clivn-light.svg" width="49%" alt="CLIVN"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
