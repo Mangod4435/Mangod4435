@@ -2,7 +2,8 @@ name: Expressive Profile
 
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "0 0 31 12 *"
+      timezone: 'Asia/Bangkok'
   workflow_dispatch:
   push:
     paths:
